@@ -13,7 +13,7 @@ MSc thesis: a **metastability-based true random number generator (TRNG) on FPGA*
 
 <sub>VHDL · Vivado / XSim · Tcl · MATLAB — Low-Power Systems Design course, University of Calabria, 2026</sub>
 
-**[esp32s3-touch-thermostat](https://github.com/nstsvt14/esp32s3-touch-thermostat)** — Touchscreen thermostat for a home boiler on a 230 V mains-powered board: **8.1 mm** minimum isolation between mains and low-voltage copper, and MATLAB-driven LTspice checks that led to adding a reset supervisor before ordering the boards. [Try the simulator](https://nstsvt14.github.io/esp32s3-touch-thermostat/simulator/).
+**[esp32s3-touch-thermostat](https://github.com/nstsvt14/esp32s3-touch-thermostat)** — Touchscreen thermostat for a home boiler, on a custom 230 V mains-powered ESP32-S3 board: **7.25 mm** minimum distance between mains and low-voltage copper in the layout (geometric check, not a certification). Design finished, boards not built yet.
 
 <sub>KiCad · ESP32-S3 · MATLAB + LTspice · JavaScript · Blender — personal project, in progress (boards not yet built)</sub>
 
